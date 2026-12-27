@@ -1,4 +1,4 @@
-<img align="right" src="https://count.getloli.com/@liuyuexiaoyu1?name=liuyuexiaoyu1&theme=gelbooru&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&num=114514">
+<img align="right" src="https://count.getloli.com/@liuyuexiaoyu1?name=liuyuexiaoyu1&theme=gelbooru&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&num=0">
 
 ```
   /\_/\
